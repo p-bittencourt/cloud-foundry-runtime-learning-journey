@@ -6,10 +6,10 @@
   "license": "UNLICENSED",
   "private": true,
   "dependencies": {
-    "@sap/cds": "^7",
+    "@sap/cds": "^9",
     "@sap/xssec": "^3",
     "express": "^4",
-     "process": "^0.11.10"
+    "process": "^0.11.10"
   },
   "devDependencies": {
     "@cap-js/sqlite": "^1",
